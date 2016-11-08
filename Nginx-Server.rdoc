@@ -1,4 +1,4 @@
-== Set up Nginx Server with SSL
+== Set up Nginx Server
 
 Install Nginx on Ubuntu by using the following command
 
@@ -39,6 +39,40 @@ To verify you can see the Mattermost running thru the proxy by using the followi
 
 * curl http://localhost
 * You should be able to see a page with Mattermost – Signup
+
+=== Setup the Nginx with SSL
+
+To install the let’s encrypt using the following command
+
+   git clone https://github.com/letsencrypt/letsencrypt
+
+Make sure that port 80 is not use by anything, also stop the Nginx server
+
+   sudo service nginx stop
+   netstat -na | grep ':80.*LISTEN'
+   ./letsencrypt-auto certonly –standalone
+
+Modify the file at /etc/Nginx/sites-available/mattermost
+
+Copy and add the Nginx config to the file from the following link here
+
+Restart the Nginx server by using the following command
+
+  sudo service nginx start
+
+Add the following line to corn so the certificate will renew itself every month
+
+  crontab –e
+  @monthly /home/ubuntu/letsencrypt/letsencrypt-auto certonly --reinstall -d yourdomainname && sudo service nginx reload
+
+
+
+
+
+
+
+
+
 
 
 
