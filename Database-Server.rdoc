@@ -28,7 +28,7 @@ After finishing setting up the database, you need to allow the Postgres to liste
 
   sudo vi /etc/postgresql/9.3/main/postgresql.conf
 
-Uncomment the line that said listen_addresses and change the ((*localhost*)) to the ((***))
+Uncomment the line that said listen_addresses and change the localhost to the *
 
 Save and Exit out of that file
 
