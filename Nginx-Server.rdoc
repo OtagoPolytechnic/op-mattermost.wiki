@@ -21,7 +21,7 @@ Configure the Nginx to the proxy connection from the internet to the Mattermost 
 
   sudo touch /etc/nginx/sites-available/mattermost
 
-* Go to the following link here and copy the Nginx script to the file
+* Go to the following link here[https://github.com/OtagoPolytechnic/op-mattermost/blob/master/etc/Nginx/sites-available/mattermost] and copy the Nginx script to the file
 
 Remove the existing file by using the following command
 
@@ -54,7 +54,7 @@ Make sure that port 80 is not use by anything, also stop the Nginx server
 
 Modify the file at /etc/Nginx/sites-available/mattermost
 
-Copy and add the Nginx config to the file from the following link here
+Copy and add the Nginx config to the file from the following link here[https://github.com/OtagoPolytechnic/op-mattermost/blob/master/etc/Nginx/sites-available/mattermost]
 
 Restart the Nginx server by using the following command
 
