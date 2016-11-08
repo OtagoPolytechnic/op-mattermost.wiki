@@ -1,0 +1,58 @@
+== Set up Nginx Server with SSL
+
+Install Nginx on Ubuntu by using the following command
+
+  sudo apt-get install Nginx
+
+After Install the Nginx. Verify the Nginx is running
+
+  curl http://10.10.10.3
+* * You should be able to see a page with Welcome to NGINX!
+
+You can also manage the Nginx by using the following command
+
+  sudo service nginx stop
+  sudo service nginx start
+  sudo service nginx restart
+
+Configure the Nginx to the proxy connection from the internet to the Mattermost server
+
+* Create a configuration file for the Mattermost
+
+  sudo touch /etc/nginx/sites-available/mattermost
+
+* Go to the following link here and copy the Nginx script to the file
+
+Remove the existing file by using the following command
+
+  sudo rm /etc/nginx/sites-enabled/default
+
+Link the Mattermost config file by using the following command
+
+  sudo ln -s /etc/nginx/sites-available/mattermost /etc/nginx/sites-enabled/mattermost
+
+Restart the Nginx server by using the following command
+
+  sudo service nginx restart
+
+To verify you can see the Mattermost running thru the proxy by using the following command
+
+* curl http://localhost
+* You should be able to see a page with Mattermost – Signup
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
