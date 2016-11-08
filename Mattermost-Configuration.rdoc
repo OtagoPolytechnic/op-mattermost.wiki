@@ -1,0 +1,31 @@
+== Additional Mattermost Configuration
+
+1. Open the web browser and go to https://mattermost.op-bit.nz and create a team and the user
+
+2. The first user is automatically assign as the system admin
+
+3. Form the town-square channel click the dropdown and choose the System Console option
+
+4. Update the Notification > Email setting to setup a SMTP email service
+
+* Set the Send Email Notification to true
+* Set the Notification Display Name to No-Reply
+* Set the Notification From Address to opbitplatforn@gmail.com
+* Set the Notification Footer Mailing Address to BIT Platform Admin
+* Set the SMTP Server username to opbitplatform@gmail.com
+* Set the SMTP Server password to BIT Platform Admin password
+* Set the SMTP Server to smtp.gmail.com
+* Set the SMTP Port to 587
+* Set the Connection Security to STARTTLS
+
+
+
+
+
+
+
+
+
+
+
+
