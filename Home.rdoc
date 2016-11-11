@@ -1,6 +1,6 @@
 == Welcome to the OP-Mattermost wiki!
 
-In this OP-Mattermost wiki will show you how to install the Mattermost version 3.4.0 on the Ubuntu 14.04. In this there will be a step on how to set up the Database server for Mattermost, a step on how to download Mattermost and installing it and also a step how to set up the Nginx server with the SSL. You can also look at the configuration file of the Mattermost on Github here[https://github.com/OtagoPolytechnic/op-mattermost].
+In this OP-Mattermost wiki will show you how to install the Mattermost version 3.4.0 on the Ubuntu 14.04. In this there will be a step on how to set up the Database server for Mattermost, a step on how to download Mattermost and installing it and also a step how to set up the Nginx server with the SSL. You can also look at the configuration file of Mattermost on Github here[https://github.com/OtagoPolytechnic/op-mattermost].
 
 Using the following step to set-up Mattermost:
 
